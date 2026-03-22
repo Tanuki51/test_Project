@@ -1,0 +1,6 @@
+git add .   // 工作区->暂存区
+git commit -m "message"   // 暂存区->版本库
+git ls-files   // 查看暂存区
+git status -s   // 查看文件状态（U-未跟踪，A-新添加，M-已修改）
+git restore page/login/index.css   // 从暂存区回退
+git rm --cached page/login/index.css   // 移除暂存区
